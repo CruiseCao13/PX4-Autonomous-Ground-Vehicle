@@ -10,17 +10,17 @@ This is a retrospective technical archive assembled in December 2026 from the su
 
 ![Vehicle prototype](docs/images/IMG_3931.png)
 
-*Figure 4-1 — Front and side views of the original vehicle prototype.*
+*Figure 1 — Front and side views of the original vehicle prototype.*
 
 ![Integrated system](docs/images/IMG_3929.png)
 
-*Figure 6-1 — Vehicle, ground control station and remote controller used in the experimental setup.*
+*Figure 2 — Vehicle, ground control station and remote controller used in the experimental setup.*
 
 ## System architecture
 
 ![Original system topology](docs/images/IMG_3928.png)
 
-*Figure 2-4 — Original overall system design from the 2025 thesis.*
+*Figure 3 — Original overall system design from the 2025 thesis.*
 
 
 ```mermaid
@@ -51,11 +51,11 @@ Simplified retrospective architecture; not a wiring specification.
 
 ![PWM wiring](docs/images/IMG_3933.png)
 
-*Figure 4-11 — Arduino PWM adaptation wiring.*
+*Figure 4 — Arduino PWM adaptation wiring.*
 
 ![PWM control flowchart](docs/images/IMG_3932.png)
 
-*Figure 4-12 — PWM adaptation logic.*
+*Figure 5 — PWM adaptation logic.*
 
 ## Experimental evidence
 
@@ -72,11 +72,11 @@ These are historical thesis-reported observations, not independently reproduced 
 
 ![Planned and actual routes](docs/images/IMG_3934.png)
 
-*Figure 6-10 — Historical route comparison: planned route in orange and actual route in red; raw trajectory logs are unavailable.*
+*Figure 6 — Historical route comparison: planned route in orange and actual route in red; raw trajectory logs are unavailable.*
 
 ![Field testing](docs/images/IMG_3926.png)
 
-*Figure 6-11 — Original field-test photograph.*
+*Figure 7 — Original field-test photograph.*
 
 ## Repository contents
 
@@ -94,7 +94,7 @@ These are historical thesis-reported observations, not independently reproduced 
 
 ![Planned waypoints](docs/images/IMG_3930.png)
 
-*Figure 5-7 — Original planned waypoint visualisation, not measured vehicle telemetry.*
+*Figure 8 — Original planned waypoint visualisation, not measured vehicle telemetry.*
 
 
 ```bash
@@ -112,7 +112,7 @@ The original firmware workspace, full ROS simulation project and raw logs are un
 
 ![Proposed optimised topology](docs/images/IMG_3927.png)
 
-*Figure 7-1 — Proposed optimised system architecture; not evidence of completed implementation.*
+*Figure 9 — Proposed optimised system architecture; not evidence of completed implementation.*
 
 ## Upstream projects
 
