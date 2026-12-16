@@ -6,7 +6,22 @@ Design and implementation of a PX4-based autonomous ground vehicle featuring Ack
 
 This is a retrospective technical archive assembled in December 2026 from the surviving 2025 thesis, not the original development repository.
 
+## Prototype and hardware integration
+
+![Vehicle prototype](docs/images/IMG_3931.png)
+
+*Figure 4-1 — Front and side views of the original vehicle prototype.*
+
+![Integrated system](docs/images/IMG_3929.png)
+
+*Figure 6-1 — Vehicle, ground control station and remote controller used in the experimental setup.*
+
 ## System architecture
+
+![Original system topology](docs/images/IMG_3928.png)
+
+*Figure 2-4 — Original overall system design from the 2025 thesis.*
+
 
 ```mermaid
 flowchart LR
@@ -32,6 +47,16 @@ Simplified retrospective architecture; not a wiring specification.
 - QGroundControl waypoint mission configuration and autonomous cruising.
 - Preliminary PX4/ROS simulation exploration.
 
+## Embedded control
+
+![PWM wiring](docs/images/IMG_3933.png)
+
+*Figure 4-11 — Arduino PWM adaptation wiring.*
+
+![PWM control flowchart](docs/images/IMG_3932.png)
+
+*Figure 4-12 — PWM adaptation logic.*
+
 ## Experimental evidence
 
 | Experiment | Historical thesis-reported result |
@@ -43,6 +68,15 @@ Simplified retrospective architecture; not a wiring specification.
 | Waypoint mission | Autonomous cruising and return demonstrated; larger turning deviations and intermittent steering |
 
 These are historical thesis-reported observations, not independently reproduced results. Raw telemetry logs are unavailable. The 160 m result is a tested distance, not a measured maximum range. Manual obstacle manoeuvring is not autonomous obstacle detection.
+
+
+![Planned and actual routes](docs/images/IMG_3934.png)
+
+*Figure 6-10 — Historical route comparison: planned route in orange and actual route in red; raw trajectory logs are unavailable.*
+
+![Field testing](docs/images/IMG_3926.png)
+
+*Figure 6-11 — Original field-test photograph.*
 
 ## Repository contents
 
@@ -58,6 +92,11 @@ These are historical thesis-reported observations, not independently reproduced 
 
 ## Waypoint visualisation
 
+![Planned waypoints](docs/images/IMG_3930.png)
+
+*Figure 5-7 — Original planned waypoint visualisation, not measured vehicle telemetry.*
+
+
 ```bash
 python -m pip install -r requirements.txt
 python analysis/plot_waypoints.py
@@ -68,6 +107,12 @@ The script plots planned waypoints, not the measured vehicle trajectory. It is a
 ## Project status and limitations
 
 The original firmware workspace, full ROS simulation project and raw logs are unavailable. Historical sketches and mission files are archival references only, not validated for deployment. Further development could include repeated GNSS trials, cross-track error analysis, improved failsafe logic and ground-vehicle control.
+
+## Proposed system improvements
+
+![Proposed optimised topology](docs/images/IMG_3927.png)
+
+*Figure 7-1 — Proposed optimised system architecture; not evidence of completed implementation.*
 
 ## 中文简介
 
