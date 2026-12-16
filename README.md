@@ -1,6 +1,6 @@
 # PX4 Autonomous Ground Vehicle
 
-**Undergraduate final-year engineering project | Xihua University | May 2025**
+**Undergraduate final-year engineering project | May 2025**
 
 Design and implementation of a PX4-based autonomous ground vehicle featuring Ackermann steering, waypoint navigation, embedded control and field testing. The prototype used Pixhawk 6C and integrated electric propulsion, steering, battery and electronic control systems, remote control and ground-station telemetry.
 
@@ -113,10 +113,6 @@ The original firmware workspace, full ROS simulation project and raw logs are un
 ![Proposed optimised topology](docs/images/IMG_3927.png)
 
 *Figure 7-1 — Proposed optimised system architecture; not evidence of completed implementation.*
-
-## 中文简介
-
-本项目为西华大学新能源汽车工程专业本科毕业设计《基于 PX4 的无人车系统设计与实现》，于 2025 年 5 月完成。2026 年 12 月根据保留的论文资料重新整理本仓库，保留历史工程成果及其局限，后续可继续补充。
 
 ## Upstream projects
 
